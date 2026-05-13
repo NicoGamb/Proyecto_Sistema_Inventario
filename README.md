@@ -48,6 +48,3 @@ En el futuro podría incluir:
 -- Autor
   
 Nicolás Gambino.
-
-Estudiante de la Tecnicatura Universitaria en Programación
-Universidad Nacional del Oeste – Buenos Aires, Argentina
